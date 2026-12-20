@@ -165,5 +165,7 @@
     "Checking": "Έλεγχος",
     "PleaseSelectAServerFirst": "Πρώτα επίλεξε έναν διακομιστή",
     "Language": "Γλώσσα",
-    "ChangeLanguage": "Αλλαγή γλώσσας"
+    "ChangeLanguage": "Αλλαγή γλώσσας",
+    "DeviceLanguages": "Γλώσσες συσκευής",
+    "AvailableLanguages": "Διαθέσιμες γλώσσες"
 }

@@ -165,5 +165,7 @@
     "Checking": "در حال بررسی",
     "PleaseSelectAServerFirst": "لطفاً ابتدا یک سرور انتخاب کنید",
     "Language": "زبان",
-    "ChangeLanguage": "تغییر زبان"
+    "ChangeLanguage": "تغییر زبان",
+    "DeviceLanguages": "زبان‌های دستگاه",
+    "AvailableLanguages": "زبان‌های موجود"
 }

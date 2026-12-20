@@ -165,5 +165,7 @@
     "Checking": "កំពុងពិនិត្យ",
     "PleaseSelectAServerFirst": "សូមជ្រើសរើសម៉ាស៊ីនមេជាមុនសិន",
     "Language": "ភាសា",
-    "ChangeLanguage": "ប្តូរភាសា"
+    "ChangeLanguage": "ប្តូរភាសា",
+    "DeviceLanguages": "ភាសារបស់ឧបករណ៍",
+    "AvailableLanguages": "ភាសាដែលមាន"
 }

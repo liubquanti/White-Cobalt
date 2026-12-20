@@ -165,5 +165,7 @@
     "Checking": "Тексерілуде",
     "PleaseSelectAServerFirst": "Алдымен серверді таңдаңыз",
     "Language": "Тіл",
-    "ChangeLanguage": "Тілді өзгерту"
+    "ChangeLanguage": "Тілді өзгерту",
+    "DeviceLanguages": "Құрылғы тілдері",
+    "AvailableLanguages": "Қолжетімді тілдер"
 }

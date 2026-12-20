@@ -165,5 +165,7 @@
     "Checking": "Se verifică",
     "PleaseSelectAServerFirst": "Mai întâi selectează un server",
     "Language": "Limbă",
-    "ChangeLanguage": "Schimbă limba"
+    "ChangeLanguage": "Schimbă limba",
+    "DeviceLanguages": "Limbile dispozitivului",
+    "AvailableLanguages": "Limbi disponibile"
 }

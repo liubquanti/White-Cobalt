@@ -165,5 +165,7 @@
     "Checking": "בודק",
     "PleaseSelectAServerFirst": "יש לבחור שרת תחילה",
     "Language": "שפה",
-    "ChangeLanguage": "שינוי שפה"
+    "ChangeLanguage": "שינוי שפה",
+    "DeviceLanguages": "שפות המכשיר",
+    "AvailableLanguages": "שפות זמינות"
 }

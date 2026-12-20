@@ -165,5 +165,7 @@
     "Checking": "পরীক্ষা করা হচ্ছে",
     "PleaseSelectAServerFirst": "অনুগ্রহ করে প্রথমে একটি সার্ভার নির্বাচন করুন",
     "Language": "ভাষা",
-    "ChangeLanguage": "ভাষা পরিবর্তন করুন"
+    "ChangeLanguage": "ভাষা পরিবর্তন করুন",
+    "DeviceLanguages": "ডিভাইসের ভাষা",
+    "AvailableLanguages": "উপলব্ধ ভাষা"
 }

@@ -165,5 +165,7 @@
     "Checking": "შემოწმება",
     "PleaseSelectAServerFirst": "ჯერ აირჩიეთ სერვერი",
     "Language": "ენა",
-    "ChangeLanguage": "ენის შეცვლა"
+    "ChangeLanguage": "ენის შეცვლა",
+    "DeviceLanguages": "მოწყობილობის ენები",
+    "AvailableLanguages": "ხელმისაწვდომი ენები"
 }

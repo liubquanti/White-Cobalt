@@ -165,5 +165,7 @@
     "Checking": "Pārbauda",
     "PleaseSelectAServerFirst": "Lūdzu, vispirms izvēlies serveri",
     "Language": "Valoda",
-    "ChangeLanguage": "Mainīt valodu"
+    "ChangeLanguage": "Mainīt valodu",
+    "DeviceLanguages": "Ierīces valodas",
+    "AvailableLanguages": "Pieejamās valodas"
 }

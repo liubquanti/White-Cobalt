@@ -170,5 +170,7 @@ abstract class  LocaleKeys {
   static const PleaseSelectAServerFirst = 'PleaseSelectAServerFirst';
   static const Language = 'Language';
   static const ChangeLanguage = 'ChangeLanguage';
+  static const DeviceLanguages = 'DeviceLanguages';
+  static const AvailableLanguages = 'AvailableLanguages';
 
 }

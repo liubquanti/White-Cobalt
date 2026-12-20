@@ -45,16 +45,20 @@ class LanguageScreen extends StatelessWidget {
     return AppScaffold(
       title: LocaleKeys.ChangeLanguage.tr(),
       body: PageScrollView(
-        top: AppSpacing.gap,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (device.isNotEmpty) ...[
-            ...separated([for (final l in device) tile(l)]),
-            const SizedBox(height: AppSpacing.gap),
-            const Divider(),
-            const SizedBox(height: AppSpacing.gap),
-          ],
-          ...separated([for (final l in others) tile(l)]),
+          if (device.isNotEmpty)
+            Section(
+              first: true,
+              title: LocaleKeys.DeviceLanguages.tr(),
+              children: [for (final l in device) tile(l)],
+            ),
+          if (others.isNotEmpty)
+            Section(
+              first: device.isEmpty,
+              title: LocaleKeys.AvailableLanguages.tr(),
+              children: [for (final l in others) tile(l)],
+            ),
         ],
       ),
     );

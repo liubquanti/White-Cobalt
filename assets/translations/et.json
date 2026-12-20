@@ -165,5 +165,7 @@
     "Checking": "Kontrollimine",
     "PleaseSelectAServerFirst": "Palun vali kõigepealt server",
     "Language": "Keel",
-    "ChangeLanguage": "Muuda keelt"
+    "ChangeLanguage": "Muuda keelt",
+    "DeviceLanguages": "Seadme keeled",
+    "AvailableLanguages": "Saadaolevad keeled"
 }

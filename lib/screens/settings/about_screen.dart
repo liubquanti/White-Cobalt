@@ -246,14 +246,12 @@ class _WideLinkButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Align(
-      alignment: AlignmentDirectional.centerStart,
-      child: BorderedIconButton(
-        icon: icon,
-        label: label,
-        labelStyle: const TextStyle(fontSize: 14),
-        onTap: () => openExternalUrl(url),
-      ),
+    return BorderedIconButton(
+      icon: icon,
+      label: label,
+      labelStyle: const TextStyle(fontSize: 14),
+      expand: true,
+      onTap: () => openExternalUrl(url),
     );
   }
 }

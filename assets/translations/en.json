@@ -165,5 +165,7 @@
     "Checking": "Checking",
     "PleaseSelectAServerFirst": "Please select a server first",
     "Language": "Language",
-    "ChangeLanguage": "Change Language"
+    "ChangeLanguage": "Change Language",
+    "DeviceLanguages": "Device languages",
+    "AvailableLanguages": "Available languages"
 }

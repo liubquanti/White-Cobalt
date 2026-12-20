@@ -283,11 +283,14 @@ class _TabBarDelegate extends SliverPersistentHeaderDelegate {
       color: AppColors.background,
       child: Padding(
         padding: const EdgeInsets.fromLTRB(AppSpacing.page, 10, AppSpacing.page, 10),
+        // controller.animation moves continuously while swiping between pages
+        // (and during animateTo), so the highlight follows the finger.
         child: ListenableBuilder(
-          listenable: controller,
+          listenable: controller.animation!,
           builder: (context, _) => SegmentedSwitch<int>(
             values: const [0, 1],
             selected: controller.index,
+            position: controller.animation!.value,
             labelOf: (i) => i == 0 ? 'Hyper' : 'Kwiat',
             onSelected: (i) => controller.animateTo(i),
             height: 36,

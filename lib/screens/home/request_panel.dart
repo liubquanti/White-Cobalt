@@ -99,77 +99,163 @@ class _ServerSelector extends StatelessWidget {
 
   static const _addCustom = '\u0000add_custom';
 
+  // Geometry of the neighbouring TextFields (Material 3 InputDecorator with a
+  // prefixIcon): a 48px icon slot from the outer edge, text 4px after it.
+  static const _height = 48.0;
+  static const _iconCenter = 24.0;
+  static const _textStart = 52.0;
+  static const _borderWidth = 1.5;
+
+  // With alignedDropdown the button content and the menu items are both
+  // inset by 16px, and the menu is exactly as wide as the button.
+  static const _alignedInset = 16.0;
+  static const _menuTextIndent = _textStart - _alignedInset;
+
   final HomeController home;
   final VoidCallback onAddCustom;
   final ValueChanged<ServerConfig> onDelete;
 
   @override
   Widget build(BuildContext context) {
-    return InputDecorator(
-      decoration: const InputDecoration(
-        prefixIcon: InputIcon(AppIcons.cloudDownload),
-        contentPadding: EdgeInsets.symmetric(vertical: 5, horizontal: 5),
-      ),
-      child: DropdownButtonHideUnderline(
-        child: DropdownButton<String>(
-          value: home.selected?.url ?? _addCustom,
-          isExpanded: true,
-          isDense: true,
-          menuMaxHeight: 500,
-          dropdownColor: AppColors.surface,
-          borderRadius: AppRadii.cardBorder,
-          icon: const Padding(
-            padding: EdgeInsets.only(right: 8),
-            child: SvgIcon(AppIcons.selector, color: AppColors.textSecondary),
+    // One snapshot for both lists. DropdownButton asserts that the
+    // selectedItemBuilder result and items have the same length; reading
+    // home.servers twice (or lazily, from inside the builder) can see two
+    // different lists mid-delete, before the controller notifies.
+    final servers = home.servers;
+    // The popup menu and the hover/splash ink are both sized to the
+    // DropdownButton itself, so the button fills the whole field (the border
+    // is painted on top of it) and the leading icon lives inside the selected
+    // item. Icon and text positions match the TextFields below, and menu
+    // items are indented so their text lines up with the field's text.
+    Widget selected(Widget label) => SizedBox(
+          height: _height,
+          child: Row(
+            children: [
+              // Content starts at _alignedInset; centre the icon on _iconCenter.
+              const SizedBox(
+                width: 2 * (_iconCenter - _alignedInset),
+                child: OverflowBox(
+                  maxWidth: 48,
+                  child: InputIcon(AppIcons.cloudDownload),
+                ),
+              ),
+              // The icon slot ends at 2 * _iconCenter - _alignedInset.
+              const SizedBox(width: _textStart - (2 * _iconCenter - _alignedInset)),
+              Expanded(child: label),
+            ],
           ),
-          items: [
-            for (final server in home.servers)
-              DropdownMenuItem(
-                value: server.url,
-                // Long-press a server in the open menu to delete it.
-                child: GestureDetector(
-                  behavior: HitTestBehavior.opaque,
-                  onLongPress: () {
-                    Navigator.of(context).pop();
-                    Future.microtask(() => onDelete(server));
-                  },
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Text(
-                          server.displayLabel,
-                          style: const TextStyle(fontSize: 14),
-                          overflow: TextOverflow.ellipsis,
-                        ),
+        );
+
+    final selectedItems = <Widget>[
+      for (final server in servers)
+        selected(
+          Row(
+            children: [
+              Flexible(
+                child: Text(
+                  server.displayLabel,
+                  style: const TextStyle(fontSize: 14),
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
+              if (server.hasApiKey) ...[
+                const SizedBox(width: 4),
+                Pill(LocaleKeys.KEY.tr(), color: AppColors.success),
+              ],
+            ],
+          ),
+        ),
+      selected(
+        Text(
+          LocaleKeys.AddCustomServer.tr(),
+          style: TextStyle(
+            fontSize: 14,
+            fontWeight: servers.isEmpty ? FontWeight.bold : FontWeight.normal,
+          ),
+          overflow: TextOverflow.ellipsis,
+        ),
+      ),
+    ];
+
+    return DecoratedBox(
+      position: DecorationPosition.foreground,
+      decoration: BoxDecoration(
+        borderRadius: AppRadii.cardBorder,
+        border: Border.all(color: AppColors.outline, width: _borderWidth),
+      ),
+      child: Material(
+        type: MaterialType.transparency,
+        child: ButtonTheme.fromButtonThemeData(
+          data: ButtonTheme.of(context).copyWith(alignedDropdown: true),
+          child: DropdownButtonHideUnderline(
+            child: DropdownButton<String>(
+              value: home.selected?.url ?? _addCustom,
+              isExpanded: true,
+              menuMaxHeight: 500,
+              dropdownColor: AppColors.surface,
+              borderRadius: AppRadii.cardBorder,
+              // alignedDropdown adds 4px after the icon: 4 + 9 = 13px, as before.
+              icon: const Padding(
+                padding: EdgeInsets.only(right: 9),
+                child: SvgIcon(AppIcons.selector, color: AppColors.textSecondary),
+              ),
+              // Prebuilt in this build, together with items, so both always have
+              // the same length.
+              selectedItemBuilder: (_) => selectedItems,
+              items: [
+                for (final server in servers)
+                  DropdownMenuItem(
+                    value: server.url,
+                    // Long-press a server in the open menu to delete it.
+                    child: GestureDetector(
+                      behavior: HitTestBehavior.opaque,
+                      onLongPress: () {
+                        Navigator.of(context).pop();
+                        Future.microtask(() => onDelete(server));
+                      },
+                      child: Row(
+                        children: [
+                          const SizedBox(width: _menuTextIndent),
+                          Expanded(
+                            child: Text(
+                              server.displayLabel,
+                              style: const TextStyle(fontSize: 14),
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                          if (server.hasApiKey) ...[
+                            const SizedBox(width: 4),
+                            Pill(LocaleKeys.KEY.tr(), color: AppColors.success),
+                          ],
+                        ],
                       ),
-                      if (server.hasApiKey) ...[
-                        const SizedBox(width: 4),
-                        Pill(LocaleKeys.KEY.tr(), color: AppColors.success),
-                      ],
-                    ],
+                    ),
+                  ),
+                DropdownMenuItem(
+                  value: _addCustom,
+                  child: Padding(
+                    padding: const EdgeInsets.only(left: _menuTextIndent),
+                    child: Text(
+                      LocaleKeys.AddCustomServer.tr(),
+                      style: TextStyle(
+                        fontSize: 14,
+                        fontWeight: servers.isEmpty ? FontWeight.bold : FontWeight.normal,
+                      ),
+                    ),
                   ),
                 ),
-              ),
-            DropdownMenuItem(
-              value: _addCustom,
-              child: Text(
-                LocaleKeys.AddCustomServer.tr(),
-                style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: home.servers.isEmpty ? FontWeight.bold : FontWeight.normal,
-                ),
-              ),
+              ],
+              onChanged: home.busy
+                  ? null
+                  : (value) {
+                      if (value == _addCustom) {
+                        onAddCustom();
+                      } else if (value != null) {
+                        home.selectServer(value);
+                      }
+                    },
             ),
-          ],
-          onChanged: home.busy
-              ? null
-              : (value) {
-                  if (value == _addCustom) {
-                    onAddCustom();
-                  } else if (value != null) {
-                    home.selectServer(value);
-                  }
-                },
+          ),
         ),
       ),
     );

@@ -165,5 +165,7 @@
     "Checking": "چیک ہو رہا ہے",
     "PleaseSelectAServerFirst": "براہ کرم پہلے ایک سرور منتخب کریں",
     "Language": "زبان",
-    "ChangeLanguage": "زبان تبدیل کریں"
+    "ChangeLanguage": "زبان تبدیل کریں",
+    "DeviceLanguages": "آلے کی زبانیں",
+    "AvailableLanguages": "دستیاب زبانیں"
 }

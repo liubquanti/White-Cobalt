@@ -165,5 +165,7 @@
     "Checking": "Controleren",
     "PleaseSelectAServerFirst": "Selecteer eerst een server",
     "Language": "Taal",
-    "ChangeLanguage": "Taal wijzigen"
+    "ChangeLanguage": "Taal wijzigen",
+    "DeviceLanguages": "Apparaattalen",
+    "AvailableLanguages": "Beschikbare talen"
 }

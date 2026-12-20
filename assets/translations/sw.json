@@ -165,5 +165,7 @@
     "Checking": "Inaangalia",
     "PleaseSelectAServerFirst": "Tafadhali chagua seva kwanza",
     "Language": "Lugha",
-    "ChangeLanguage": "Badilisha Lugha"
+    "ChangeLanguage": "Badilisha Lugha",
+    "DeviceLanguages": "Lugha za kifaa",
+    "AvailableLanguages": "Lugha zinazopatikana"
 }

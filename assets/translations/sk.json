@@ -165,5 +165,7 @@
     "Checking": "Kontrola",
     "PleaseSelectAServerFirst": "Najprv vyber server",
     "Language": "Jazyk",
-    "ChangeLanguage": "Zmeniť jazyk"
+    "ChangeLanguage": "Zmeniť jazyk",
+    "DeviceLanguages": "Jazyky zariadenia",
+    "AvailableLanguages": "Dostupné jazyky"
 }

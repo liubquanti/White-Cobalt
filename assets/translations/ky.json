@@ -165,5 +165,7 @@
     "Checking": "Текшерилүүдө",
     "PleaseSelectAServerFirst": "Адегенде серверди тандаңыз",
     "Language": "Тил",
-    "ChangeLanguage": "Тилди өзгөртүү"
+    "ChangeLanguage": "Тилди өзгөртүү",
+    "DeviceLanguages": "Түзмөктүн тилдери",
+    "AvailableLanguages": "Жеткиликтүү тилдер"
 }

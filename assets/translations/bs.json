@@ -165,5 +165,7 @@
     "Checking": "Provjera",
     "PleaseSelectAServerFirst": "Molimo prvo odaberite server",
     "Language": "Jezik",
-    "ChangeLanguage": "Promijeni Jezik"
+    "ChangeLanguage": "Promijeni Jezik",
+    "DeviceLanguages": "Jezici uređaja",
+    "AvailableLanguages": "Dostupni jezici"
 }

@@ -165,5 +165,7 @@
     "Checking": "Menyemak",
     "PleaseSelectAServerFirst": "Sila pilih pelayan dahulu",
     "Language": "Bahasa",
-    "ChangeLanguage": "Tukar Bahasa"
+    "ChangeLanguage": "Tukar Bahasa",
+    "DeviceLanguages": "Bahasa peranti",
+    "AvailableLanguages": "Bahasa yang tersedia"
 }

@@ -165,5 +165,7 @@
     "Checking": "جارٍ التحقق",
     "PleaseSelectAServerFirst": "يرجى اختيار خادم أولاً",
     "Language": "اللغة",
-    "ChangeLanguage": "تغيير اللغة"
+    "ChangeLanguage": "تغيير اللغة",
+    "DeviceLanguages": "لغات الجهاز",
+    "AvailableLanguages": "اللغات المتاحة"
 }

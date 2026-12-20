@@ -165,5 +165,7 @@
     "Checking": "Duke kontrolluar",
     "PleaseSelectAServerFirst": "Zgjidh një server së pari",
     "Language": "Gjuha",
-    "ChangeLanguage": "Ndrysho gjuhën"
+    "ChangeLanguage": "Ndrysho gjuhën",
+    "DeviceLanguages": "Gjuhët e pajisjes",
+    "AvailableLanguages": "Gjuhët e disponueshme"
 }

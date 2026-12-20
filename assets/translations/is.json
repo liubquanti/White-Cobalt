@@ -165,5 +165,7 @@
     "Checking": "Athuga",
     "PleaseSelectAServerFirst": "Veldu fyrst netþjón",
     "Language": "Tungumál",
-    "ChangeLanguage": "Breyta tungumáli"
+    "ChangeLanguage": "Breyta tungumáli",
+    "DeviceLanguages": "Tungumál tækis",
+    "AvailableLanguages": "Tiltæk tungumál"
 }

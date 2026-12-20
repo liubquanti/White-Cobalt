@@ -165,5 +165,7 @@
     "Checking": "Vérification...",
     "PleaseSelectAServerFirst": "Veuillez d’abord sélectionner un serveur",
     "Language": "Langue",
-    "ChangeLanguage": "Changer la langue"
+    "ChangeLanguage": "Changer la langue",
+    "DeviceLanguages": "Langues de l'appareil",
+    "AvailableLanguages": "Langues disponibles"
 }

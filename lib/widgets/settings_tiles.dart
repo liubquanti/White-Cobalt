@@ -119,6 +119,17 @@ class DropdownTile extends StatelessWidget {
   final List<String> options;
   final ValueChanged<String> onChanged;
 
+  static const _width = 70.0;
+  static const _height = 40.0;
+  static const _borderWidth = 1.5;
+  static const _iconSize = 22.0;
+
+  /// Gap between the arrow and the field's right edge (border + old padding).
+  static const _iconEnd = 6.5;
+
+  /// alignedDropdown ends the button content 4px before the field's edge.
+  static const _alignedEnd = 4.0;
+
   @override
   Widget build(BuildContext context) {
     return SurfaceCard(
@@ -127,38 +138,96 @@ class DropdownTile extends StatelessWidget {
         children: [
           Expanded(child: _TileLabel(icon: icon, title: title, subtitle: subtitle)),
           const SizedBox(width: 5),
-          Container(
-            width: 70,
-            height: 40,
-            alignment: Alignment.centerRight,
-            padding: const EdgeInsets.symmetric(horizontal: 5),
-            decoration: BoxDecoration(
-              border: Border.all(color: AppColors.border, width: 1.5),
-              borderRadius: AppRadii.smallBorder,
-            ),
-            child: DropdownButtonHideUnderline(
-              child: DropdownButton<String>(
-                value: options.contains(value) ? value : options.first,
-                borderRadius: AppRadii.cardBorder,
-                alignment: AlignmentDirectional.centerEnd,
-                dropdownColor: AppColors.surface,
-                icon: const SvgIcon(AppIcons.selector, color: AppColors.textSecondary),
-                style: const TextStyle(color: AppColors.textSecondary, fontFamily: 'NotoSansMono'),
-                items: [
-                  for (final option in options)
-                    DropdownMenuItem(
-                      value: option,
-                      alignment: AlignmentDirectional.center,
-                      child: Text(option),
+          // The popup menu and the hover/splash ink are both sized to the
+          // DropdownButton, so the button fills the whole field (the border is
+          // painted on top). alignedDropdown makes the menu exactly as wide as
+          // the field; menu items are centred in it.
+          SizedBox(
+            width: _width,
+            height: _height,
+            child: DecoratedBox(
+              position: DecorationPosition.foreground,
+              decoration: BoxDecoration(
+                border: Border.all(color: AppColors.border, width: _borderWidth),
+                borderRadius: AppRadii.smallBorder,
+              ),
+              child: Material(
+                type: MaterialType.transparency,
+                child: ButtonTheme.fromButtonThemeData(
+                  data: ButtonTheme.of(context).copyWith(alignedDropdown: true),
+                  child: DropdownButtonHideUnderline(
+                    child: DropdownButton<String>(
+                      value: options.contains(value) ? value : options.first,
+                      isExpanded: true,
+                      borderRadius: AppRadii.smallBorder,
+                      alignment: AlignmentDirectional.centerEnd,
+                      dropdownColor: AppColors.surface,
+                      icon: const Padding(
+                        padding: EdgeInsetsDirectional.only(end: _iconEnd - _alignedEnd),
+                        child: SvgIcon(
+                          AppIcons.selector,
+                          size: _iconSize,
+                          color: AppColors.textSecondary,
+                        ),
+                      ),
+                      style: const TextStyle(
+                        color: AppColors.textSecondary,
+                        fontFamily: 'NotoSansMono',
+                      ),
+                      selectedItemBuilder: (context) => [
+                        for (final option in options)
+                          _OneLine(option, alignment: AlignmentDirectional.centerEnd),
+                      ],
+                      items: [
+                        for (final option in options)
+                          DropdownMenuItem(
+                            value: option,
+                            alignment: AlignmentDirectional.center,
+                            child: _OneLine(option, alignment: AlignmentDirectional.center),
+                          ),
+                      ],
+                      onChanged: (v) {
+                        if (v != null) onChanged(v);
+                      },
                     ),
-                ],
-                onChanged: (v) {
-                  if (v != null) onChanged(v);
-                },
+                  ),
+                ),
               ),
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// Single-line text placed by [alignment] in its slot. It may extend past the
+/// slot's edges (into the 16px alignedDropdown insets) instead of being
+/// clipped or wrapped, which the narrow dropdown field needs.
+class _OneLine extends StatelessWidget {
+  const _OneLine(this.text, {required this.alignment});
+
+  final String text;
+  final AlignmentGeometry alignment;
+
+  @override
+  Widget build(BuildContext context) {
+    // The dropdown button hands its selected item tight constraints (the full
+    // field height), so centre explicitly instead of relying on the parent.
+    return Align(
+      alignment: alignment,
+      child: SizedBox(
+        height: 24,
+        // Loose in both axes: a tight 24px height would make the (shorter)
+        // text line paint at the top of the box instead of centred.
+        child: OverflowBox(
+          minWidth: 0,
+          maxWidth: double.infinity,
+          minHeight: 0,
+          maxHeight: double.infinity,
+          alignment: alignment,
+          child: Text(text, maxLines: 1, softWrap: false),
+        ),
       ),
     );
   }

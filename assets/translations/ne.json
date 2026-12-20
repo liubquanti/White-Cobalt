@@ -165,5 +165,7 @@
     "Checking": "जाँच गर्दै",
     "PleaseSelectAServerFirst": "कृपया पहिले एउटा सर्भर छान्नुहोस्",
     "Language": "भाषा",
-    "ChangeLanguage": "भाषा परिवर्तन गर्नुहोस्"
+    "ChangeLanguage": "भाषा परिवर्तन गर्नुहोस्",
+    "DeviceLanguages": "उपकरणका भाषाहरू",
+    "AvailableLanguages": "उपलब्ध भाषाहरू"
 }

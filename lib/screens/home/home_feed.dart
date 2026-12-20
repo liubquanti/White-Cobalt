@@ -99,6 +99,7 @@ class _BannerCard extends StatelessWidget {
       padding: EdgeInsets.zero,
       borderColor: AppColors.borderSubtle,
       onTap: () => openExternalUrl(banner.link),
+      inkOnTop: true,
       child: Stack(
         children: [
           Positioned.fill(
@@ -213,6 +214,7 @@ class _ChangelogCard extends StatelessWidget {
       padding: EdgeInsets.zero,
       borderColor: AppColors.borderSubtle,
       onTap: () => pushPage(context, ChangelogScreen(entry: entry)),
+      inkOnTop: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

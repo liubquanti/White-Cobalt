@@ -165,5 +165,7 @@
     "Checking": "Gaan na",
     "PleaseSelectAServerFirst": "Kies asseblief eers 'n bediener",
     "Language": "Taal",
-    "ChangeLanguage": "Verander Taal"
+    "ChangeLanguage": "Verander Taal",
+    "DeviceLanguages": "Toestel se tale",
+    "AvailableLanguages": "Beskikbare tale"
 }

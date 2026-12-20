@@ -165,5 +165,7 @@
     "Checking": "Comprovant",
     "PleaseSelectAServerFirst": "Selecciona primer un servidor",
     "Language": "Idioma",
-    "ChangeLanguage": "Canvia l'Idioma"
+    "ChangeLanguage": "Canvia l'Idioma",
+    "DeviceLanguages": "Idiomes del dispositiu",
+    "AvailableLanguages": "Idiomes disponibles"
 }

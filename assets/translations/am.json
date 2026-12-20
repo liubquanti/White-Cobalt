@@ -165,5 +165,7 @@
     "Checking": "በመመርመር ላይ",
     "PleaseSelectAServerFirst": "እባክዎ መጀመሪያ አገልጋይ ይምረጡ",
     "Language": "ቋንቋ",
-    "ChangeLanguage": "ቋንቋ ቀይር"
+    "ChangeLanguage": "ቋንቋ ቀይር",
+    "DeviceLanguages": "የመሣሪያ ቋንቋዎች",
+    "AvailableLanguages": "የሚገኙ ቋንቋዎች"
 }

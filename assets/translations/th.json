@@ -165,5 +165,7 @@
     "Checking": "กำลังตรวจสอบ",
     "PleaseSelectAServerFirst": "กรุณาเลือกเซิร์ฟเวอร์ก่อน",
     "Language": "ภาษา",
-    "ChangeLanguage": "เปลี่ยนภาษา"
+    "ChangeLanguage": "เปลี่ยนภาษา",
+    "DeviceLanguages": "ภาษาของอุปกรณ์",
+    "AvailableLanguages": "ภาษาที่ใช้ได้"
 }

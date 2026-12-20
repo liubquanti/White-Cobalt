@@ -165,5 +165,7 @@
     "Checking": "Sinusuri",
     "PleaseSelectAServerFirst": "Mangyaring pumili muna ng server",
     "Language": "Wika",
-    "ChangeLanguage": "Baguhin ang Wika"
+    "ChangeLanguage": "Baguhin ang Wika",
+    "DeviceLanguages": "Mga wika ng device",
+    "AvailableLanguages": "Mga available na wika"
 }

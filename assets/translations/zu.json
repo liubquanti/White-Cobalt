@@ -165,5 +165,7 @@
     "Checking": "Iyahlola",
     "PleaseSelectAServerFirst": "Sicela ukhethe iseva kuqala",
     "Language": "Ulimi",
-    "ChangeLanguage": "Shintsha Ulimi"
+    "ChangeLanguage": "Shintsha Ulimi",
+    "DeviceLanguages": "Izilimi zedivayisi",
+    "AvailableLanguages": "Izilimi ezitholakalayo"
 }

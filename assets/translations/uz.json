@@ -165,5 +165,7 @@
     "Checking": "Tekshirilmoqda",
     "PleaseSelectAServerFirst": "Avval serverni tanlang",
     "Language": "Til",
-    "ChangeLanguage": "Tilni o'zgartirish"
+    "ChangeLanguage": "Tilni o'zgartirish",
+    "DeviceLanguages": "Qurilma tillari",
+    "AvailableLanguages": "Mavjud tillar"
 }

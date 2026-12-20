@@ -165,5 +165,7 @@
     "Checking": "Tjekker",
     "PleaseSelectAServerFirst": "Vælg venligst en server først",
     "Language": "Sprog",
-    "ChangeLanguage": "Skift Sprog"
+    "ChangeLanguage": "Skift Sprog",
+    "DeviceLanguages": "Enhedens sprog",
+    "AvailableLanguages": "Tilgængelige sprog"
 }

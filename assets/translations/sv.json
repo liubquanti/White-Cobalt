@@ -165,5 +165,7 @@
     "Checking": "Kontrollerar",
     "PleaseSelectAServerFirst": "Välj en server först",
     "Language": "Språk",
-    "ChangeLanguage": "Byt språk"
+    "ChangeLanguage": "Byt språk",
+    "DeviceLanguages": "Enhetens språk",
+    "AvailableLanguages": "Tillgängliga språk"
 }

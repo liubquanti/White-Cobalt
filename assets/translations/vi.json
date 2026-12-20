@@ -165,5 +165,7 @@
     "Checking": "Đang kiểm tra",
     "PleaseSelectAServerFirst": "Vui lòng chọn máy chủ trước",
     "Language": "Ngôn ngữ",
-    "ChangeLanguage": "Đổi ngôn ngữ"
+    "ChangeLanguage": "Đổi ngôn ngữ",
+    "DeviceLanguages": "Ngôn ngữ thiết bị",
+    "AvailableLanguages": "Ngôn ngữ có sẵn"
 }

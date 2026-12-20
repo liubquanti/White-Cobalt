@@ -165,5 +165,7 @@
     "Checking": "Ellenőrzés",
     "PleaseSelectAServerFirst": "Előbb válassz ki egy szervert",
     "Language": "Nyelv",
-    "ChangeLanguage": "Nyelv módosítása"
+    "ChangeLanguage": "Nyelv módosítása",
+    "DeviceLanguages": "Az eszköz nyelvei",
+    "AvailableLanguages": "Elérhető nyelvek"
 }

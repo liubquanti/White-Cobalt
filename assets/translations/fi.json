@@ -165,5 +165,7 @@
     "Checking": "Tarkistetaan",
     "PleaseSelectAServerFirst": "Valitse ensin palvelin",
     "Language": "Kieli",
-    "ChangeLanguage": "Vaihda kieli"
+    "ChangeLanguage": "Vaihda kieli",
+    "DeviceLanguages": "Laitteen kielet",
+    "AvailableLanguages": "Saatavilla olevat kielet"
 }

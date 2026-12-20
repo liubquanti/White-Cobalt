@@ -165,5 +165,7 @@
     "Checking": "確認中",
     "PleaseSelectAServerFirst": "先にサーバーを選択してください",
     "Language": "言語",
-    "ChangeLanguage": "言語を変更"
+    "ChangeLanguage": "言語を変更",
+    "DeviceLanguages": "デバイスの言語",
+    "AvailableLanguages": "利用可能な言語"
 }

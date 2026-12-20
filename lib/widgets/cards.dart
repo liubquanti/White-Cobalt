@@ -14,6 +14,7 @@ class SurfaceCard extends StatelessWidget {
     this.color = AppColors.surface,
     this.borderColor = AppColors.border,
     this.clip = false,
+    this.inkOnTop = false,
   });
 
   final Widget child;
@@ -25,6 +26,12 @@ class SurfaceCard extends StatelessWidget {
   /// Clip children (e.g. images) to the rounded shape.
   final bool clip;
 
+  /// Paint the tap ripple above [child] instead of on the card's surface.
+  /// Needed when opaque children (images) would hide the ripple. The ripple
+  /// layer then takes all taps, so use it only for cards without their own
+  /// interactive children.
+  final bool inkOnTop;
+
   @override
   Widget build(BuildContext context) {
     final content = Padding(padding: padding, child: child);
@@ -35,7 +42,21 @@ class SurfaceCard extends StatelessWidget {
         side: BorderSide(color: borderColor, width: 1.5),
       ),
       clipBehavior: (onTap != null || clip) ? Clip.antiAlias : Clip.none,
-      child: onTap == null ? content : InkWell(onTap: onTap, child: content),
+      child: switch ((onTap, inkOnTop)) {
+        (null, _) => content,
+        (_, false) => InkWell(onTap: onTap, child: content),
+        (_, true) => Stack(
+            children: [
+              content,
+              Positioned.fill(
+                child: Material(
+                  type: MaterialType.transparency,
+                  child: InkWell(onTap: onTap),
+                ),
+              ),
+            ],
+          ),
+      },
     );
   }
 }
@@ -117,6 +138,7 @@ class BorderedIconButton extends StatelessWidget {
     this.label,
     this.tooltip,
     this.labelStyle = const TextStyle(fontSize: 12, fontWeight: FontWeight.bold),
+    this.expand = false,
   });
 
   final String icon;
@@ -124,6 +146,10 @@ class BorderedIconButton extends StatelessWidget {
   final String? label;
   final String? tooltip;
   final TextStyle labelStyle;
+
+  /// Fill the available width (content stays start-aligned) instead of
+  /// shrink-wrapping the icon and label.
+  final bool expand;
 
   @override
   Widget build(BuildContext context) {
@@ -139,7 +165,7 @@ class BorderedIconButton extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.all(6),
           child: Row(
-            mainAxisSize: MainAxisSize.min,
+            mainAxisSize: expand ? MainAxisSize.max : MainAxisSize.min,
             children: [
               SvgIcon(icon, size: 24),
               if (label != null) ...[

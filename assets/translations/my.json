@@ -165,5 +165,7 @@
     "Checking": "စစ်ဆေးနေသည်",
     "PleaseSelectAServerFirst": "ကျေးဇူးပြု၍ ဦးစွာဆာဗာတစ်ခုကို ရွေးပါ",
     "Language": "ဘာသာစကား",
-    "ChangeLanguage": "ဘာသာစကားပြောင်းပါ"
+    "ChangeLanguage": "ဘာသာစကားပြောင်းပါ",
+    "DeviceLanguages": "စက်ပစ္စည်း၏ ဘာသာစကားများ",
+    "AvailableLanguages": "ရရှိနိုင်သော ဘာသာစကားများ"
 }

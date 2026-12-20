@@ -181,7 +181,9 @@ class CodegenLoader extends AssetLoader{
   "Checking": "Gaan na",
   "PleaseSelectAServerFirst": "Kies asseblief eers 'n bediener",
   "Language": "Taal",
-  "ChangeLanguage": "Verander Taal"
+  "ChangeLanguage": "Verander Taal",
+  "DeviceLanguages": "Toestel se tale",
+  "AvailableLanguages": "Beskikbare tale"
 };
 static const Map<String,dynamic> _am = {
   "Creators": "ፈጣሪዎች",
@@ -350,7 +352,9 @@ static const Map<String,dynamic> _am = {
   "Checking": "በመመርመር ላይ",
   "PleaseSelectAServerFirst": "እባክዎ መጀመሪያ አገልጋይ ይምረጡ",
   "Language": "ቋንቋ",
-  "ChangeLanguage": "ቋንቋ ቀይር"
+  "ChangeLanguage": "ቋንቋ ቀይር",
+  "DeviceLanguages": "የመሣሪያ ቋንቋዎች",
+  "AvailableLanguages": "የሚገኙ ቋንቋዎች"
 };
 static const Map<String,dynamic> _ar = {
   "Creators": "المنشئون",
@@ -519,7 +523,9 @@ static const Map<String,dynamic> _ar = {
   "Checking": "جارٍ التحقق",
   "PleaseSelectAServerFirst": "يرجى اختيار خادم أولاً",
   "Language": "اللغة",
-  "ChangeLanguage": "تغيير اللغة"
+  "ChangeLanguage": "تغيير اللغة",
+  "DeviceLanguages": "لغات الجهاز",
+  "AvailableLanguages": "اللغات المتاحة"
 };
 static const Map<String,dynamic> _az = {
   "Creators": "Yaradıcılar",
@@ -688,7 +694,9 @@ static const Map<String,dynamic> _az = {
   "Checking": "Yoxlanılır",
   "PleaseSelectAServerFirst": "Zəhmət olmasa əvvəlcə server seçin",
   "Language": "Dil",
-  "ChangeLanguage": "Dili Dəyiş"
+  "ChangeLanguage": "Dili Dəyiş",
+  "DeviceLanguages": "Cihaz dilləri",
+  "AvailableLanguages": "Mövcud dillər"
 };
 static const Map<String,dynamic> _bg = {
   "Creators": "Създатели",
@@ -857,7 +865,9 @@ static const Map<String,dynamic> _bg = {
   "Checking": "Проверка",
   "PleaseSelectAServerFirst": "Първо избери сървър",
   "Language": "Език",
-  "ChangeLanguage": "Смяна на езика"
+  "ChangeLanguage": "Смяна на езика",
+  "DeviceLanguages": "Езици на устройството",
+  "AvailableLanguages": "Налични езици"
 };
 static const Map<String,dynamic> _bn = {
   "Creators": "নির্মাতা",
@@ -1026,7 +1036,9 @@ static const Map<String,dynamic> _bn = {
   "Checking": "পরীক্ষা করা হচ্ছে",
   "PleaseSelectAServerFirst": "অনুগ্রহ করে প্রথমে একটি সার্ভার নির্বাচন করুন",
   "Language": "ভাষা",
-  "ChangeLanguage": "ভাষা পরিবর্তন করুন"
+  "ChangeLanguage": "ভাষা পরিবর্তন করুন",
+  "DeviceLanguages": "ডিভাইসের ভাষা",
+  "AvailableLanguages": "উপলব্ধ ভাষা"
 };
 static const Map<String,dynamic> _bs = {
   "Creators": "Kreatori",
@@ -1195,7 +1207,9 @@ static const Map<String,dynamic> _bs = {
   "Checking": "Provjera",
   "PleaseSelectAServerFirst": "Molimo prvo odaberite server",
   "Language": "Jezik",
-  "ChangeLanguage": "Promijeni Jezik"
+  "ChangeLanguage": "Promijeni Jezik",
+  "DeviceLanguages": "Jezici uređaja",
+  "AvailableLanguages": "Dostupni jezici"
 };
 static const Map<String,dynamic> _ca = {
   "Creators": "Creadors",
@@ -1364,7 +1378,9 @@ static const Map<String,dynamic> _ca = {
   "Checking": "Comprovant",
   "PleaseSelectAServerFirst": "Selecciona primer un servidor",
   "Language": "Idioma",
-  "ChangeLanguage": "Canvia l'Idioma"
+  "ChangeLanguage": "Canvia l'Idioma",
+  "DeviceLanguages": "Idiomes del dispositiu",
+  "AvailableLanguages": "Idiomes disponibles"
 };
 static const Map<String,dynamic> _cs = {
   "Creators": "Tvůrci",
@@ -1533,7 +1549,9 @@ static const Map<String,dynamic> _cs = {
   "Checking": "Kontrola",
   "PleaseSelectAServerFirst": "Nejdřív vyber server",
   "Language": "Jazyk",
-  "ChangeLanguage": "Změnit jazyk"
+  "ChangeLanguage": "Změnit jazyk",
+  "DeviceLanguages": "Jazyky zařízení",
+  "AvailableLanguages": "Dostupné jazyky"
 };
 static const Map<String,dynamic> _da = {
   "Creators": "Skabere",
@@ -1702,7 +1720,9 @@ static const Map<String,dynamic> _da = {
   "Checking": "Tjekker",
   "PleaseSelectAServerFirst": "Vælg venligst en server først",
   "Language": "Sprog",
-  "ChangeLanguage": "Skift Sprog"
+  "ChangeLanguage": "Skift Sprog",
+  "DeviceLanguages": "Enhedens sprog",
+  "AvailableLanguages": "Tilgængelige sprog"
 };
 static const Map<String,dynamic> _de = {
   "Creators": "Ersteller",
@@ -1871,7 +1891,9 @@ static const Map<String,dynamic> _de = {
   "Checking": "Überprüfen...",
   "PleaseSelectAServerFirst": "Bitte zuerst einen Server auswählen",
   "Language": "Sprache",
-  "ChangeLanguage": "Sprache ändern"
+  "ChangeLanguage": "Sprache ändern",
+  "DeviceLanguages": "Gerätesprachen",
+  "AvailableLanguages": "Verfügbare Sprachen"
 };
 static const Map<String,dynamic> _el = {
   "Creators": "Δημιουργοί",
@@ -2040,7 +2062,9 @@ static const Map<String,dynamic> _el = {
   "Checking": "Έλεγχος",
   "PleaseSelectAServerFirst": "Πρώτα επίλεξε έναν διακομιστή",
   "Language": "Γλώσσα",
-  "ChangeLanguage": "Αλλαγή γλώσσας"
+  "ChangeLanguage": "Αλλαγή γλώσσας",
+  "DeviceLanguages": "Γλώσσες συσκευής",
+  "AvailableLanguages": "Διαθέσιμες γλώσσες"
 };
 static const Map<String,dynamic> _en = {
   "Creators": "Creators",
@@ -2209,7 +2233,9 @@ static const Map<String,dynamic> _en = {
   "Checking": "Checking",
   "PleaseSelectAServerFirst": "Please select a server first",
   "Language": "Language",
-  "ChangeLanguage": "Change Language"
+  "ChangeLanguage": "Change Language",
+  "DeviceLanguages": "Device languages",
+  "AvailableLanguages": "Available languages"
 };
 static const Map<String,dynamic> _es = {
   "Creators": "Creadores",
@@ -2378,7 +2404,9 @@ static const Map<String,dynamic> _es = {
   "Checking": "Comprobando",
   "PleaseSelectAServerFirst": "Primero selecciona un servidor",
   "Language": "Idioma",
-  "ChangeLanguage": "Cambiar idioma"
+  "ChangeLanguage": "Cambiar idioma",
+  "DeviceLanguages": "Idiomas del dispositivo",
+  "AvailableLanguages": "Idiomas disponibles"
 };
 static const Map<String,dynamic> _et = {
   "Creators": "Loojad",
@@ -2547,7 +2575,9 @@ static const Map<String,dynamic> _et = {
   "Checking": "Kontrollimine",
   "PleaseSelectAServerFirst": "Palun vali kõigepealt server",
   "Language": "Keel",
-  "ChangeLanguage": "Muuda keelt"
+  "ChangeLanguage": "Muuda keelt",
+  "DeviceLanguages": "Seadme keeled",
+  "AvailableLanguages": "Saadaolevad keeled"
 };
 static const Map<String,dynamic> _fa = {
   "Creators": "سازندگان",
@@ -2716,7 +2746,9 @@ static const Map<String,dynamic> _fa = {
   "Checking": "در حال بررسی",
   "PleaseSelectAServerFirst": "لطفاً ابتدا یک سرور انتخاب کنید",
   "Language": "زبان",
-  "ChangeLanguage": "تغییر زبان"
+  "ChangeLanguage": "تغییر زبان",
+  "DeviceLanguages": "زبان‌های دستگاه",
+  "AvailableLanguages": "زبان‌های موجود"
 };
 static const Map<String,dynamic> _fi = {
   "Creators": "Tekijät",
@@ -2885,7 +2917,9 @@ static const Map<String,dynamic> _fi = {
   "Checking": "Tarkistetaan",
   "PleaseSelectAServerFirst": "Valitse ensin palvelin",
   "Language": "Kieli",
-  "ChangeLanguage": "Vaihda kieli"
+  "ChangeLanguage": "Vaihda kieli",
+  "DeviceLanguages": "Laitteen kielet",
+  "AvailableLanguages": "Saatavilla olevat kielet"
 };
 static const Map<String,dynamic> _fil = {
   "Creators": "Mga Tagalikha",
@@ -3054,7 +3088,9 @@ static const Map<String,dynamic> _fil = {
   "Checking": "Sinusuri",
   "PleaseSelectAServerFirst": "Mangyaring pumili muna ng server",
   "Language": "Wika",
-  "ChangeLanguage": "Baguhin ang Wika"
+  "ChangeLanguage": "Baguhin ang Wika",
+  "DeviceLanguages": "Mga wika ng device",
+  "AvailableLanguages": "Mga available na wika"
 };
 static const Map<String,dynamic> _fr = {
   "Creators": "Créateurs",
@@ -3223,7 +3259,9 @@ static const Map<String,dynamic> _fr = {
   "Checking": "Vérification...",
   "PleaseSelectAServerFirst": "Veuillez d’abord sélectionner un serveur",
   "Language": "Langue",
-  "ChangeLanguage": "Changer la langue"
+  "ChangeLanguage": "Changer la langue",
+  "DeviceLanguages": "Langues de l'appareil",
+  "AvailableLanguages": "Langues disponibles"
 };
 static const Map<String,dynamic> _he = {
   "Creators": "יוצרים",
@@ -3392,7 +3430,9 @@ static const Map<String,dynamic> _he = {
   "Checking": "בודק",
   "PleaseSelectAServerFirst": "יש לבחור שרת תחילה",
   "Language": "שפה",
-  "ChangeLanguage": "שינוי שפה"
+  "ChangeLanguage": "שינוי שפה",
+  "DeviceLanguages": "שפות המכשיר",
+  "AvailableLanguages": "שפות זמינות"
 };
 static const Map<String,dynamic> _hi = {
   "Creators": "निर्माता",
@@ -3561,7 +3601,9 @@ static const Map<String,dynamic> _hi = {
   "Checking": "जाँच हो रही है...",
   "PleaseSelectAServerFirst": "कृपया पहले एक सर्वर चुनें",
   "Language": "भाषा",
-  "ChangeLanguage": "भाषा बदलें"
+  "ChangeLanguage": "भाषा बदलें",
+  "DeviceLanguages": "डिवाइस की भाषाएँ",
+  "AvailableLanguages": "उपलब्ध भाषाएँ"
 };
 static const Map<String,dynamic> _hr = {
   "Creators": "Autori",
@@ -3730,7 +3772,9 @@ static const Map<String,dynamic> _hr = {
   "Checking": "Provjera",
   "PleaseSelectAServerFirst": "Najprije odaberi poslužitelj",
   "Language": "Jezik",
-  "ChangeLanguage": "Promijeni jezik"
+  "ChangeLanguage": "Promijeni jezik",
+  "DeviceLanguages": "Jezici uređaja",
+  "AvailableLanguages": "Dostupni jezici"
 };
 static const Map<String,dynamic> _hu = {
   "Creators": "Készítők",
@@ -3899,7 +3943,9 @@ static const Map<String,dynamic> _hu = {
   "Checking": "Ellenőrzés",
   "PleaseSelectAServerFirst": "Előbb válassz ki egy szervert",
   "Language": "Nyelv",
-  "ChangeLanguage": "Nyelv módosítása"
+  "ChangeLanguage": "Nyelv módosítása",
+  "DeviceLanguages": "Az eszköz nyelvei",
+  "AvailableLanguages": "Elérhető nyelvek"
 };
 static const Map<String,dynamic> _hy = {
   "Creators": "Ստեղծողներ",
@@ -4068,7 +4114,9 @@ static const Map<String,dynamic> _hy = {
   "Checking": "Ստուգում",
   "PleaseSelectAServerFirst": "Նախ ընտրեք սերվեր",
   "Language": "Լեզու",
-  "ChangeLanguage": "Փոխել լեզուն"
+  "ChangeLanguage": "Փոխել լեզուն",
+  "DeviceLanguages": "Սարքի լեզուներ",
+  "AvailableLanguages": "Հասանելի լեզուներ"
 };
 static const Map<String,dynamic> _id = {
   "Creators": "Kreator",
@@ -4237,7 +4285,9 @@ static const Map<String,dynamic> _id = {
   "Checking": "Memeriksa",
   "PleaseSelectAServerFirst": "Silakan pilih server terlebih dahulu",
   "Language": "Bahasa",
-  "ChangeLanguage": "Ubah Bahasa"
+  "ChangeLanguage": "Ubah Bahasa",
+  "DeviceLanguages": "Bahasa perangkat",
+  "AvailableLanguages": "Bahasa yang tersedia"
 };
 static const Map<String,dynamic> _is = {
   "Creators": "Höfundar",
@@ -4406,7 +4456,9 @@ static const Map<String,dynamic> _is = {
   "Checking": "Athuga",
   "PleaseSelectAServerFirst": "Veldu fyrst netþjón",
   "Language": "Tungumál",
-  "ChangeLanguage": "Breyta tungumáli"
+  "ChangeLanguage": "Breyta tungumáli",
+  "DeviceLanguages": "Tungumál tækis",
+  "AvailableLanguages": "Tiltæk tungumál"
 };
 static const Map<String,dynamic> _it = {
   "Creators": "Creatori",
@@ -4575,7 +4627,9 @@ static const Map<String,dynamic> _it = {
   "Checking": "Controllo",
   "PleaseSelectAServerFirst": "Seleziona prima un server",
   "Language": "Lingua",
-  "ChangeLanguage": "Cambia lingua"
+  "ChangeLanguage": "Cambia lingua",
+  "DeviceLanguages": "Lingue del dispositivo",
+  "AvailableLanguages": "Lingue disponibili"
 };
 static const Map<String,dynamic> _ja = {
   "Creators": "制作者",
@@ -4744,7 +4798,9 @@ static const Map<String,dynamic> _ja = {
   "Checking": "確認中",
   "PleaseSelectAServerFirst": "先にサーバーを選択してください",
   "Language": "言語",
-  "ChangeLanguage": "言語を変更"
+  "ChangeLanguage": "言語を変更",
+  "DeviceLanguages": "デバイスの言語",
+  "AvailableLanguages": "利用可能な言語"
 };
 static const Map<String,dynamic> _ka = {
   "Creators": "შემქმნელები",
@@ -4913,7 +4969,9 @@ static const Map<String,dynamic> _ka = {
   "Checking": "შემოწმება",
   "PleaseSelectAServerFirst": "ჯერ აირჩიეთ სერვერი",
   "Language": "ენა",
-  "ChangeLanguage": "ენის შეცვლა"
+  "ChangeLanguage": "ენის შეცვლა",
+  "DeviceLanguages": "მოწყობილობის ენები",
+  "AvailableLanguages": "ხელმისაწვდომი ენები"
 };
 static const Map<String,dynamic> _kk = {
   "Creators": "Жасаушылар",
@@ -5082,7 +5140,9 @@ static const Map<String,dynamic> _kk = {
   "Checking": "Тексерілуде",
   "PleaseSelectAServerFirst": "Алдымен серверді таңдаңыз",
   "Language": "Тіл",
-  "ChangeLanguage": "Тілді өзгерту"
+  "ChangeLanguage": "Тілді өзгерту",
+  "DeviceLanguages": "Құрылғы тілдері",
+  "AvailableLanguages": "Қолжетімді тілдер"
 };
 static const Map<String,dynamic> _km = {
   "Creators": "អ្នកបង្កើត",
@@ -5251,7 +5311,9 @@ static const Map<String,dynamic> _km = {
   "Checking": "កំពុងពិនិត្យ",
   "PleaseSelectAServerFirst": "សូមជ្រើសរើសម៉ាស៊ីនមេជាមុនសិន",
   "Language": "ភាសា",
-  "ChangeLanguage": "ប្តូរភាសា"
+  "ChangeLanguage": "ប្តូរភាសា",
+  "DeviceLanguages": "ភាសារបស់ឧបករណ៍",
+  "AvailableLanguages": "ភាសាដែលមាន"
 };
 static const Map<String,dynamic> _ko = {
   "Creators": "제작자",
@@ -5420,7 +5482,9 @@ static const Map<String,dynamic> _ko = {
   "Checking": "확인 중",
   "PleaseSelectAServerFirst": "먼저 서버를 선택해 주세요",
   "Language": "언어",
-  "ChangeLanguage": "언어 변경"
+  "ChangeLanguage": "언어 변경",
+  "DeviceLanguages": "기기 언어",
+  "AvailableLanguages": "사용 가능한 언어"
 };
 static const Map<String,dynamic> _ky = {
   "Creators": "Түзүүчүлөр",
@@ -5589,7 +5653,9 @@ static const Map<String,dynamic> _ky = {
   "Checking": "Текшерилүүдө",
   "PleaseSelectAServerFirst": "Адегенде серверди тандаңыз",
   "Language": "Тил",
-  "ChangeLanguage": "Тилди өзгөртүү"
+  "ChangeLanguage": "Тилди өзгөртүү",
+  "DeviceLanguages": "Түзмөктүн тилдери",
+  "AvailableLanguages": "Жеткиликтүү тилдер"
 };
 static const Map<String,dynamic> _lo = {
   "Creators": "ຜູ້ສ້າງ",
@@ -5758,7 +5824,9 @@ static const Map<String,dynamic> _lo = {
   "Checking": "ກຳລັງກວດສອບ",
   "PleaseSelectAServerFirst": "ກະລຸນາເລືອກເຊີບເວີກ່ອນ",
   "Language": "ພາສາ",
-  "ChangeLanguage": "ປ່ຽນພາສາ"
+  "ChangeLanguage": "ປ່ຽນພາສາ",
+  "DeviceLanguages": "ພາສາຂອງອຸປະກອນ",
+  "AvailableLanguages": "ພາສາທີ່ມີໃຫ້"
 };
 static const Map<String,dynamic> _lt = {
   "Creators": "Kūrėjai",
@@ -5927,7 +5995,9 @@ static const Map<String,dynamic> _lt = {
   "Checking": "Tikrinama",
   "PleaseSelectAServerFirst": "Pirmiausia pasirink serverį",
   "Language": "Kalba",
-  "ChangeLanguage": "Keisti kalbą"
+  "ChangeLanguage": "Keisti kalbą",
+  "DeviceLanguages": "Įrenginio kalbos",
+  "AvailableLanguages": "Galimos kalbos"
 };
 static const Map<String,dynamic> _lv = {
   "Creators": "Veidotāji",
@@ -6096,7 +6166,9 @@ static const Map<String,dynamic> _lv = {
   "Checking": "Pārbauda",
   "PleaseSelectAServerFirst": "Lūdzu, vispirms izvēlies serveri",
   "Language": "Valoda",
-  "ChangeLanguage": "Mainīt valodu"
+  "ChangeLanguage": "Mainīt valodu",
+  "DeviceLanguages": "Ierīces valodas",
+  "AvailableLanguages": "Pieejamās valodas"
 };
 static const Map<String,dynamic> _mk = {
   "Creators": "Автори",
@@ -6265,7 +6337,9 @@ static const Map<String,dynamic> _mk = {
   "Checking": "Се проверува",
   "PleaseSelectAServerFirst": "Прво избери сервер",
   "Language": "Јазик",
-  "ChangeLanguage": "Промени јазик"
+  "ChangeLanguage": "Промени јазик",
+  "DeviceLanguages": "Јазици на уредот",
+  "AvailableLanguages": "Достапни јазици"
 };
 static const Map<String,dynamic> _mn = {
   "Creators": "Бүтээгчид",
@@ -6434,7 +6508,9 @@ static const Map<String,dynamic> _mn = {
   "Checking": "Шалгаж байна",
   "PleaseSelectAServerFirst": "Эхлээд серверээ сонгоно уу",
   "Language": "Хэл",
-  "ChangeLanguage": "Хэл солих"
+  "ChangeLanguage": "Хэл солих",
+  "DeviceLanguages": "Төхөөрөмжийн хэлнүүд",
+  "AvailableLanguages": "Боломжтой хэлнүүд"
 };
 static const Map<String,dynamic> _ms = {
   "Creators": "Pencipta",
@@ -6603,7 +6679,9 @@ static const Map<String,dynamic> _ms = {
   "Checking": "Menyemak",
   "PleaseSelectAServerFirst": "Sila pilih pelayan dahulu",
   "Language": "Bahasa",
-  "ChangeLanguage": "Tukar Bahasa"
+  "ChangeLanguage": "Tukar Bahasa",
+  "DeviceLanguages": "Bahasa peranti",
+  "AvailableLanguages": "Bahasa yang tersedia"
 };
 static const Map<String,dynamic> _my = {
   "Creators": "ဖန်တီးသူများ",
@@ -6772,7 +6850,9 @@ static const Map<String,dynamic> _my = {
   "Checking": "စစ်ဆေးနေသည်",
   "PleaseSelectAServerFirst": "ကျေးဇူးပြု၍ ဦးစွာဆာဗာတစ်ခုကို ရွေးပါ",
   "Language": "ဘာသာစကား",
-  "ChangeLanguage": "ဘာသာစကားပြောင်းပါ"
+  "ChangeLanguage": "ဘာသာစကားပြောင်းပါ",
+  "DeviceLanguages": "စက်ပစ္စည်း၏ ဘာသာစကားများ",
+  "AvailableLanguages": "ရရှိနိုင်သော ဘာသာစကားများ"
 };
 static const Map<String,dynamic> _ne = {
   "Creators": "सिर्जनाकर्ता",
@@ -6941,7 +7021,9 @@ static const Map<String,dynamic> _ne = {
   "Checking": "जाँच गर्दै",
   "PleaseSelectAServerFirst": "कृपया पहिले एउटा सर्भर छान्नुहोस्",
   "Language": "भाषा",
-  "ChangeLanguage": "भाषा परिवर्तन गर्नुहोस्"
+  "ChangeLanguage": "भाषा परिवर्तन गर्नुहोस्",
+  "DeviceLanguages": "उपकरणका भाषाहरू",
+  "AvailableLanguages": "उपलब्ध भाषाहरू"
 };
 static const Map<String,dynamic> _nl = {
   "Creators": "Makers",
@@ -7110,7 +7192,9 @@ static const Map<String,dynamic> _nl = {
   "Checking": "Controleren",
   "PleaseSelectAServerFirst": "Selecteer eerst een server",
   "Language": "Taal",
-  "ChangeLanguage": "Taal wijzigen"
+  "ChangeLanguage": "Taal wijzigen",
+  "DeviceLanguages": "Apparaattalen",
+  "AvailableLanguages": "Beschikbare talen"
 };
 static const Map<String,dynamic> _no = {
   "Creators": "Skapere",
@@ -7279,7 +7363,9 @@ static const Map<String,dynamic> _no = {
   "Checking": "Sjekker",
   "PleaseSelectAServerFirst": "Velg en server først",
   "Language": "Språk",
-  "ChangeLanguage": "Endre språk"
+  "ChangeLanguage": "Endre språk",
+  "DeviceLanguages": "Enhetens språk",
+  "AvailableLanguages": "Tilgjengelige språk"
 };
 static const Map<String,dynamic> _pl = {
   "Creators": "Twórcy",
@@ -7448,7 +7534,9 @@ static const Map<String,dynamic> _pl = {
   "Checking": "Sprawdzanie",
   "PleaseSelectAServerFirst": "Najpierw wybierz serwer",
   "Language": "Język",
-  "ChangeLanguage": "Zmień język"
+  "ChangeLanguage": "Zmień język",
+  "DeviceLanguages": "Języki urządzenia",
+  "AvailableLanguages": "Dostępne języki"
 };
 static const Map<String,dynamic> _pt = {
   "Creators": "Criadores",
@@ -7617,7 +7705,9 @@ static const Map<String,dynamic> _pt = {
   "Checking": "Verificando",
   "PleaseSelectAServerFirst": "Primeiro selecione um servidor",
   "Language": "Idioma",
-  "ChangeLanguage": "Mudar idioma"
+  "ChangeLanguage": "Mudar idioma",
+  "DeviceLanguages": "Idiomas do dispositivo",
+  "AvailableLanguages": "Idiomas disponíveis"
 };
 static const Map<String,dynamic> _ro = {
   "Creators": "Creatori",
@@ -7786,7 +7876,9 @@ static const Map<String,dynamic> _ro = {
   "Checking": "Se verifică",
   "PleaseSelectAServerFirst": "Mai întâi selectează un server",
   "Language": "Limbă",
-  "ChangeLanguage": "Schimbă limba"
+  "ChangeLanguage": "Schimbă limba",
+  "DeviceLanguages": "Limbile dispozitivului",
+  "AvailableLanguages": "Limbi disponibile"
 };
 static const Map<String,dynamic> _ru = {
   "Creators": "Создатели",
@@ -7955,7 +8047,9 @@ static const Map<String,dynamic> _ru = {
   "Checking": "Проверка",
   "PleaseSelectAServerFirst": "Сначала выберите сервер",
   "Language": "Язык",
-  "ChangeLanguage": "Изменить язык"
+  "ChangeLanguage": "Изменить язык",
+  "DeviceLanguages": "Языки устройства",
+  "AvailableLanguages": "Доступные языки"
 };
 static const Map<String,dynamic> _si = {
   "Creators": "නිර්මාපකයන්",
@@ -8124,7 +8218,9 @@ static const Map<String,dynamic> _si = {
   "Checking": "පරීක්ෂා කරමින්",
   "PleaseSelectAServerFirst": "කරුණාකර පළමුව සේවාදායකයක් තෝරන්න",
   "Language": "භාෂාව",
-  "ChangeLanguage": "භාෂාව වෙනස් කරන්න"
+  "ChangeLanguage": "භාෂාව වෙනස් කරන්න",
+  "DeviceLanguages": "උපාංගයේ භාෂා",
+  "AvailableLanguages": "ලබා ගත හැකි භාෂා"
 };
 static const Map<String,dynamic> _sk = {
   "Creators": "Tvorcovia",
@@ -8293,7 +8389,9 @@ static const Map<String,dynamic> _sk = {
   "Checking": "Kontrola",
   "PleaseSelectAServerFirst": "Najprv vyber server",
   "Language": "Jazyk",
-  "ChangeLanguage": "Zmeniť jazyk"
+  "ChangeLanguage": "Zmeniť jazyk",
+  "DeviceLanguages": "Jazyky zariadenia",
+  "AvailableLanguages": "Dostupné jazyky"
 };
 static const Map<String,dynamic> _sl = {
   "Creators": "Ustvarjalci",
@@ -8462,7 +8560,9 @@ static const Map<String,dynamic> _sl = {
   "Checking": "Preverjanje",
   "PleaseSelectAServerFirst": "Najprej izberi strežnik",
   "Language": "Jezik",
-  "ChangeLanguage": "Spremeni jezik"
+  "ChangeLanguage": "Spremeni jezik",
+  "DeviceLanguages": "Jeziki naprave",
+  "AvailableLanguages": "Razpoložljivi jeziki"
 };
 static const Map<String,dynamic> _sq = {
   "Creators": "Krijuesit",
@@ -8631,7 +8731,9 @@ static const Map<String,dynamic> _sq = {
   "Checking": "Duke kontrolluar",
   "PleaseSelectAServerFirst": "Zgjidh një server së pari",
   "Language": "Gjuha",
-  "ChangeLanguage": "Ndrysho gjuhën"
+  "ChangeLanguage": "Ndrysho gjuhën",
+  "DeviceLanguages": "Gjuhët e pajisjes",
+  "AvailableLanguages": "Gjuhët e disponueshme"
 };
 static const Map<String,dynamic> _sr = {
   "Creators": "Аутори",
@@ -8800,7 +8902,9 @@ static const Map<String,dynamic> _sr = {
   "Checking": "Провера",
   "PleaseSelectAServerFirst": "Прво изабери сервер",
   "Language": "Језик",
-  "ChangeLanguage": "Промени језик"
+  "ChangeLanguage": "Промени језик",
+  "DeviceLanguages": "Језици уређаја",
+  "AvailableLanguages": "Доступни језици"
 };
 static const Map<String,dynamic> _sv = {
   "Creators": "Skapare",
@@ -8969,7 +9073,9 @@ static const Map<String,dynamic> _sv = {
   "Checking": "Kontrollerar",
   "PleaseSelectAServerFirst": "Välj en server först",
   "Language": "Språk",
-  "ChangeLanguage": "Byt språk"
+  "ChangeLanguage": "Byt språk",
+  "DeviceLanguages": "Enhetens språk",
+  "AvailableLanguages": "Tillgängliga språk"
 };
 static const Map<String,dynamic> _sw = {
   "Creators": "Waundaji",
@@ -9138,7 +9244,9 @@ static const Map<String,dynamic> _sw = {
   "Checking": "Inaangalia",
   "PleaseSelectAServerFirst": "Tafadhali chagua seva kwanza",
   "Language": "Lugha",
-  "ChangeLanguage": "Badilisha Lugha"
+  "ChangeLanguage": "Badilisha Lugha",
+  "DeviceLanguages": "Lugha za kifaa",
+  "AvailableLanguages": "Lugha zinazopatikana"
 };
 static const Map<String,dynamic> _th = {
   "Creators": "ผู้สร้าง",
@@ -9307,7 +9415,9 @@ static const Map<String,dynamic> _th = {
   "Checking": "กำลังตรวจสอบ",
   "PleaseSelectAServerFirst": "กรุณาเลือกเซิร์ฟเวอร์ก่อน",
   "Language": "ภาษา",
-  "ChangeLanguage": "เปลี่ยนภาษา"
+  "ChangeLanguage": "เปลี่ยนภาษา",
+  "DeviceLanguages": "ภาษาของอุปกรณ์",
+  "AvailableLanguages": "ภาษาที่ใช้ได้"
 };
 static const Map<String,dynamic> _tr = {
   "Creators": "Yaratıcılar",
@@ -9476,7 +9586,9 @@ static const Map<String,dynamic> _tr = {
   "Checking": "Kontrol ediliyor",
   "PleaseSelectAServerFirst": "Önce bir sunucu seç",
   "Language": "Dil",
-  "ChangeLanguage": "Dili değiştir"
+  "ChangeLanguage": "Dili değiştir",
+  "DeviceLanguages": "Cihaz dilleri",
+  "AvailableLanguages": "Kullanılabilir diller"
 };
 static const Map<String,dynamic> _uk = {
   "Creators": "Творці",
@@ -9645,7 +9757,9 @@ static const Map<String,dynamic> _uk = {
   "Checking": "Перевірка",
   "PleaseSelectAServerFirst": "Спочатку виберіть сервер",
   "Language": "Мова",
-  "ChangeLanguage": "Змінити мову"
+  "ChangeLanguage": "Змінити мову",
+  "DeviceLanguages": "Мови пристрою",
+  "AvailableLanguages": "Доступні мови"
 };
 static const Map<String,dynamic> _ur = {
   "Creators": "تخلیق کار",
@@ -9814,7 +9928,9 @@ static const Map<String,dynamic> _ur = {
   "Checking": "چیک ہو رہا ہے",
   "PleaseSelectAServerFirst": "براہ کرم پہلے ایک سرور منتخب کریں",
   "Language": "زبان",
-  "ChangeLanguage": "زبان تبدیل کریں"
+  "ChangeLanguage": "زبان تبدیل کریں",
+  "DeviceLanguages": "آلے کی زبانیں",
+  "AvailableLanguages": "دستیاب زبانیں"
 };
 static const Map<String,dynamic> _uz = {
   "Creators": "Yaratuvchilar",
@@ -9983,7 +10099,9 @@ static const Map<String,dynamic> _uz = {
   "Checking": "Tekshirilmoqda",
   "PleaseSelectAServerFirst": "Avval serverni tanlang",
   "Language": "Til",
-  "ChangeLanguage": "Tilni o'zgartirish"
+  "ChangeLanguage": "Tilni o'zgartirish",
+  "DeviceLanguages": "Qurilma tillari",
+  "AvailableLanguages": "Mavjud tillar"
 };
 static const Map<String,dynamic> _vi = {
   "Creators": "Người tạo",
@@ -10152,7 +10270,9 @@ static const Map<String,dynamic> _vi = {
   "Checking": "Đang kiểm tra",
   "PleaseSelectAServerFirst": "Vui lòng chọn máy chủ trước",
   "Language": "Ngôn ngữ",
-  "ChangeLanguage": "Đổi ngôn ngữ"
+  "ChangeLanguage": "Đổi ngôn ngữ",
+  "DeviceLanguages": "Ngôn ngữ thiết bị",
+  "AvailableLanguages": "Ngôn ngữ có sẵn"
 };
 static const Map<String,dynamic> _zh = {
   "Creators": "创作者",
@@ -10321,7 +10441,9 @@ static const Map<String,dynamic> _zh = {
   "Checking": "正在检查",
   "PleaseSelectAServerFirst": "请先选择一个服务器",
   "Language": "语言",
-  "ChangeLanguage": "更改语言"
+  "ChangeLanguage": "更改语言",
+  "DeviceLanguages": "设备语言",
+  "AvailableLanguages": "可用语言"
 };
 static const Map<String,dynamic> _zh_Hant = {
   "Creators": "創作者",
@@ -10490,7 +10612,9 @@ static const Map<String,dynamic> _zh_Hant = {
   "Checking": "正在檢查",
   "PleaseSelectAServerFirst": "請先選擇一個伺服器",
   "Language": "語言",
-  "ChangeLanguage": "變更語言"
+  "ChangeLanguage": "變更語言",
+  "DeviceLanguages": "裝置語言",
+  "AvailableLanguages": "可用語言"
 };
 static const Map<String,dynamic> _zu = {
   "Creators": "Abadali",
@@ -10659,7 +10783,9 @@ static const Map<String,dynamic> _zu = {
   "Checking": "Iyahlola",
   "PleaseSelectAServerFirst": "Sicela ukhethe iseva kuqala",
   "Language": "Ulimi",
-  "ChangeLanguage": "Shintsha Ulimi"
+  "ChangeLanguage": "Shintsha Ulimi",
+  "DeviceLanguages": "Izilimi zedivayisi",
+  "AvailableLanguages": "Izilimi ezitholakalayo"
 };
 static const Map<String, Map<String,dynamic>> mapLocales = {"af": _af, "am": _am, "ar": _ar, "az": _az, "bg": _bg, "bn": _bn, "bs": _bs, "ca": _ca, "cs": _cs, "da": _da, "de": _de, "el": _el, "en": _en, "es": _es, "et": _et, "fa": _fa, "fi": _fi, "fil": _fil, "fr": _fr, "he": _he, "hi": _hi, "hr": _hr, "hu": _hu, "hy": _hy, "id": _id, "is": _is, "it": _it, "ja": _ja, "ka": _ka, "kk": _kk, "km": _km, "ko": _ko, "ky": _ky, "lo": _lo, "lt": _lt, "lv": _lv, "mk": _mk, "mn": _mn, "ms": _ms, "my": _my, "ne": _ne, "nl": _nl, "no": _no, "pl": _pl, "pt": _pt, "ro": _ro, "ru": _ru, "si": _si, "sk": _sk, "sl": _sl, "sq": _sq, "sr": _sr, "sv": _sv, "sw": _sw, "th": _th, "tr": _tr, "uk": _uk, "ur": _ur, "uz": _uz, "vi": _vi, "zh": _zh, "zh_Hant": _zh_Hant, "zu": _zu};
 }

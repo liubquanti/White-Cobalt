@@ -165,5 +165,7 @@
     "Checking": "正在檢查",
     "PleaseSelectAServerFirst": "請先選擇一個伺服器",
     "Language": "語言",
-    "ChangeLanguage": "變更語言"
+    "ChangeLanguage": "變更語言",
+    "DeviceLanguages": "裝置語言",
+    "AvailableLanguages": "可用語言"
 }

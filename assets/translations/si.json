@@ -165,5 +165,7 @@
     "Checking": "පරීක්ෂා කරමින්",
     "PleaseSelectAServerFirst": "කරුණාකර පළමුව සේවාදායකයක් තෝරන්න",
     "Language": "භාෂාව",
-    "ChangeLanguage": "භාෂාව වෙනස් කරන්න"
+    "ChangeLanguage": "භාෂාව වෙනස් කරන්න",
+    "DeviceLanguages": "උපාංගයේ භාෂා",
+    "AvailableLanguages": "ලබා ගත හැකි භාෂා"
 }

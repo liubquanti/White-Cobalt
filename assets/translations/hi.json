@@ -165,5 +165,7 @@
     "Checking": "जाँच हो रही है...",
     "PleaseSelectAServerFirst": "कृपया पहले एक सर्वर चुनें",
     "Language": "भाषा",
-    "ChangeLanguage": "भाषा बदलें"
+    "ChangeLanguage": "भाषा बदलें",
+    "DeviceLanguages": "डिवाइस की भाषाएँ",
+    "AvailableLanguages": "उपलब्ध भाषाएँ"
 }

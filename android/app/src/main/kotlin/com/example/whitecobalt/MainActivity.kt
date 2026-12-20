@@ -12,10 +12,26 @@ import java.util.regex.Pattern
 class MainActivity: FlutterActivity() {
     private var sharedUrl: String? = null
 
+    /**
+     * True when Android re-creates the activity rather than delivering a fresh
+     * launch: after process death, on a relaunch from Recents, or when the
+     * activity is rebuilt from saved state. The intent is then the one that
+     * originally started the activity, so a share it carries was already
+     * handled and must not be processed again.
+     */
+    private var isRelaunch = false
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        // Must be set before super.onCreate(), which calls configureFlutterEngine().
+        isRelaunch = savedInstanceState != null ||
+            (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0
+        super.onCreate(savedInstanceState)
+    }
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         
-        processIntent(intent)
+        if (!isRelaunch) processIntent(intent)
 
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, SHARE_CHANNEL).setMethodCallHandler { call, result ->
             when (call.method) {
@@ -62,6 +78,9 @@ class MainActivity: FlutterActivity() {
         if (Intent.ACTION_SEND == action && type?.startsWith("text/") == true) {
             val fullText = intent.getStringExtra(Intent.EXTRA_TEXT)
             sharedUrl = extractUrlFromText(fullText)
+            // The URL now lives in sharedUrl until Dart takes it. Drop the share
+            // from the activity's intent so a later re-creation can't replay it.
+            setIntent(Intent(this, MainActivity::class.java).setAction(Intent.ACTION_MAIN))
         }
     }
 

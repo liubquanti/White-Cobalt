@@ -165,5 +165,7 @@
     "Checking": "Шалгаж байна",
     "PleaseSelectAServerFirst": "Эхлээд серверээ сонгоно уу",
     "Language": "Хэл",
-    "ChangeLanguage": "Хэл солих"
+    "ChangeLanguage": "Хэл солих",
+    "DeviceLanguages": "Төхөөрөмжийн хэлнүүд",
+    "AvailableLanguages": "Боломжтой хэлнүүд"
 }

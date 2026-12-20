@@ -165,5 +165,7 @@
     "Checking": "Tikrinama",
     "PleaseSelectAServerFirst": "Pirmiausia pasirink serverį",
     "Language": "Kalba",
-    "ChangeLanguage": "Keisti kalbą"
+    "ChangeLanguage": "Keisti kalbą",
+    "DeviceLanguages": "Įrenginio kalbos",
+    "AvailableLanguages": "Galimos kalbos"
 }

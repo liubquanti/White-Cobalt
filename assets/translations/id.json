@@ -165,5 +165,7 @@
     "Checking": "Memeriksa",
     "PleaseSelectAServerFirst": "Silakan pilih server terlebih dahulu",
     "Language": "Bahasa",
-    "ChangeLanguage": "Ubah Bahasa"
+    "ChangeLanguage": "Ubah Bahasa",
+    "DeviceLanguages": "Bahasa perangkat",
+    "AvailableLanguages": "Bahasa yang tersedia"
 }

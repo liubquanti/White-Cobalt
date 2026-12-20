@@ -165,5 +165,7 @@
     "Checking": "Kontrol ediliyor",
     "PleaseSelectAServerFirst": "Önce bir sunucu seç",
     "Language": "Dil",
-    "ChangeLanguage": "Dili değiştir"
+    "ChangeLanguage": "Dili değiştir",
+    "DeviceLanguages": "Cihaz dilleri",
+    "AvailableLanguages": "Kullanılabilir diller"
 }

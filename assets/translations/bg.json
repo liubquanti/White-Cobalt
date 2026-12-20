@@ -165,5 +165,7 @@
     "Checking": "Проверка",
     "PleaseSelectAServerFirst": "Първо избери сървър",
     "Language": "Език",
-    "ChangeLanguage": "Смяна на езика"
+    "ChangeLanguage": "Смяна на езика",
+    "DeviceLanguages": "Езици на устройството",
+    "AvailableLanguages": "Налични езици"
 }

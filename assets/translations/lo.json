@@ -165,5 +165,7 @@
     "Checking": "ກຳລັງກວດສອບ",
     "PleaseSelectAServerFirst": "ກະລຸນາເລືອກເຊີບເວີກ່ອນ",
     "Language": "ພາສາ",
-    "ChangeLanguage": "ປ່ຽນພາສາ"
+    "ChangeLanguage": "ປ່ຽນພາສາ",
+    "DeviceLanguages": "ພາສາຂອງອຸປະກອນ",
+    "AvailableLanguages": "ພາສາທີ່ມີໃຫ້"
 }

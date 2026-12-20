@@ -165,5 +165,7 @@
     "Checking": "Ստուգում",
     "PleaseSelectAServerFirst": "Նախ ընտրեք սերվեր",
     "Language": "Լեզու",
-    "ChangeLanguage": "Փոխել լեզուն"
+    "ChangeLanguage": "Փոխել լեզուն",
+    "DeviceLanguages": "Սարքի լեզուներ",
+    "AvailableLanguages": "Հասանելի լեզուներ"
 }

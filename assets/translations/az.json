@@ -165,5 +165,7 @@
     "Checking": "Yoxlanılır",
     "PleaseSelectAServerFirst": "Zəhmət olmasa əvvəlcə server seçin",
     "Language": "Dil",
-    "ChangeLanguage": "Dili Dəyiş"
+    "ChangeLanguage": "Dili Dəyiş",
+    "DeviceLanguages": "Cihaz dilləri",
+    "AvailableLanguages": "Mövcud dillər"
 }
