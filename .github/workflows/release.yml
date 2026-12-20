@@ -51,10 +51,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # Pin the JDK: ubuntu-latest's default Java (25) is too new for the
+      # project's Gradle 8.14, which then fails with just the version string.
+      # 17 is what the project is built with locally.
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # Must satisfy pubspec.lock (flutter >=3.44.0); matches local builds.
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.35.6'
+          flutter-version: '3.47.2'
 
       - name: Install dependencies
         run: flutter pub get
